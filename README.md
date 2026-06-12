@@ -104,6 +104,7 @@ We highly recommend using [Anchor](https://www.anchor-lang.com), a framework for
 
 ### CTFs
 - [Ackee Solana CTF](https://github.com/Ackee-Blockchain/Solana-Auditors-Bootcamp/tree/master/Capture-the-Flag)
+- [solsec-workshop](https://github.com/z0neSec/solsec-workshop): Interactive security education platform with vulnerable code, secure code, CTF challenges, and deep-dive documentation on major exploits.
 
 ### Audit Contests
 Solana security audits that are publicly available:
